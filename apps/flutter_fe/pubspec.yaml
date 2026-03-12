@@ -1,0 +1,44 @@
+name: flutter_fe
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ---- STAC ----
+  stac: ^1.1.2
+  stac_core: ^1.1.0
+
+  # ---- JSON SERIALIZATION (REQUIRED FOR CUSTOM WIDGETS) ----
+  json_annotation: ^4.9.0
+
+  # ---- OTHER ----
+  divkit: any
+  http: ^1.2.2
+  webview_flutter: ^4.7.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # ---- CODE GENERATION ----
+  build_runner: ^2.4.9
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/divkit_viewer.html
+    - assets/mock/model_pop_up.json
+    - assets/sdui/
