@@ -1,0 +1,15 @@
+{
+  "id": "with new buttons",
+  "templateId": "with new buttons",
+  "payload": {
+    "productTitle": "Wireless Noise-Canceling Headphones",
+    "productDescription": "Experience immersive sound, 30-hour battery life, and soft-touch comfort.",
+    "productImageUrl": "https://picsum.photos/id/28/600/400",
+    "productImageDescription": "Black wireless headphones placed on a wooden desk with soft lighting.",
+    "productPrice": 59.99,
+    "productQty": 5,
+    "productCurrency": "$",
+    "primaryButtonLabel": "Add product to cart"
+  },
+  "timestamp": "2025-12-04T12:45:00Z"
+}

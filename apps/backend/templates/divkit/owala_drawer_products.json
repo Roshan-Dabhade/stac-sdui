@@ -1,0 +1,291 @@
+{
+  "id": "owala_drawer_products_vscroll",
+  "template": {
+    "card": {
+      "log_id": "owala_drawer_products",
+      "variables": [
+        {
+          "type": "array",
+          "name": "sizes",
+          "value": [
+            { "label": "24oz", "id": "24" },
+            { "label": "32oz", "id": "32" },
+            { "label": "40oz", "id": "40" }
+          ]
+        },
+        {
+          "type": "integer",
+          "name": "selected_size_index",
+          "value": 0
+        },
+        {
+          "type": "array",
+          "name": "products",
+          "value": [
+            {
+              "id": "freeSip_blue_1",
+              "title": "Stainless Steel Water Bottle",
+              "subtitle": "Owala 24 oz. FreeSip",
+              "status": "In Stock",
+              "stock_text": "In Stock - 24 available",
+              "colors": ["#F6C1B6", "#67C7E6", "#1E6FEB", "#0D1B3A"],
+              "location_text": "Warehouse: A · Aisle: B2 · Shelf: Level 2",
+              "image_url": "https://i.imgur.com/7A6X8tK.png"
+            },
+            {
+              "id": "freeSip_grey_2",
+              "title": "Stainless Steel Water Bottle",
+              "subtitle": "Owala 24 oz. FreeSip",
+              "status": "In Stock",
+              "stock_text": "In Stock - 40 available",
+              "colors": ["#F6C1B6", "#67C7E6", "#1E6FEB", "#0D1B3A"],
+              "location_text": "Warehouse: A · Aisle: B2 · Shelf: Level 3",
+              "image_url": "https://i.imgur.com/C6z6u4s.png"
+            },
+            {
+              "id": "freeSip_blue_3",
+              "title": "Stainless Steel Water Bottle",
+              "subtitle": "Owala 24 oz. FreeSip",
+              "status": "In Stock",
+              "stock_text": "In Stock - 18 available",
+              "colors": ["#F6C1B6", "#67C7E6", "#1E6FEB", "#0D1B3A"],
+              "location_text": "Warehouse: B · Aisle: A1 · Shelf: Level 1",
+              "image_url": "https://i.imgur.com/7A6X8tK.png"
+            },
+            {
+              "id": "freeSip_grey_4",
+              "title": "Stainless Steel Water Bottle",
+              "subtitle": "Owala 24 oz. FreeSip",
+              "status": "In Stock",
+              "stock_text": "In Stock - 32 available",
+              "colors": ["#F6C1B6", "#67C7E6", "#1E6FEB", "#0D1B3A"],
+              "location_text": "Warehouse: B · Aisle: C3 · Shelf: Level 2",
+              "image_url": "https://i.imgur.com/C6z6u4s.png"
+            },
+            {
+              "id": "freeSip_blue_5",
+              "title": "Stainless Steel Water Bottle",
+              "subtitle": "Owala 24 oz. FreeSip",
+              "status": "In Stock",
+              "stock_text": "In Stock - 12 available",
+              "colors": ["#F6C1B6", "#67C7E6", "#1E6FEB", "#0D1B3A"],
+              "location_text": "Warehouse: C · Aisle: D4 · Shelf: Level 3",
+              "image_url": "https://i.imgur.com/7A6X8tK.png"
+            }
+          ]
+        }
+      ],
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "orientation": "vertical",
+            "width": { "type": "match_parent" },
+            "height": { "type": "fixed", "value": 560 }, 
+            "paddings": { "left": 12, "right": 12, "top": 8, "bottom": 12 },
+            "background": [{ "type": "solid", "color": "#FFFFFF" }],
+            "border": { "corner_radius": 16 },
+            "items": [
+              {
+                "type": "container",
+                "orientation": "vertical",
+                "height": { "type": "fixed", "value": 92 },
+                "items": [
+                  {
+                    "type": "container",
+                    "height": { "type": "fixed", "value": 6 },
+                    "width": { "type": "fixed", "value": 48 },
+                    "background": [{ "type": "solid", "color": "#E6E6E6" }],
+                    "border": { "corner_radius": 3 },
+                    "margins": { "bottom": 8, "top": 6 },
+                    "align_self_horizontal": "center"
+                  },
+                  {
+                    "type": "text",
+                    "text": "Owala FreeSip",
+                    "font_size": 16,
+                    "font_weight": "medium",
+                    "text_color": "#111111",
+                    "margins": { "bottom": 8, "left": 6 }
+                  },
+                  {
+                    "type": "container",
+                    "orientation": "horizontal",
+                    "height": { "type": "fixed", "value": 36 },
+                    "items": [
+                      {
+                        "type": "gallery",
+                        "orientation": "horizontal",
+                        "height": { "type": "fixed", "value": 36 },
+                        "item_builder": {
+                          "data": "@{sizes}",
+                          "data_element_name": "size",
+                          "prototypes": [
+                            {
+                              "div": {
+                                "type": "container",
+                                "width": { "type": "fixed", "value": 74 },
+                                "height": { "type": "fixed", "value": 32 },
+                                "paddings": { "left": 8, "right": 8, "top": 6, "bottom": 6 },
+                                "border": { "corner_radius": 20 },
+                                "background": [
+                                  { "type": "solid", "color": "@{index == selected_size_index ? '#E6F2FF' : '#F4F5F7'}" }
+                                ],
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "@{size.getString('label')}",
+                                    "font_size": 13,
+                                    "text_color": "@{index == selected_size_index ? '#0B66D0' : '#444444'}",
+                                    "text_alignment_horizontal": "center",
+                                    "text_alignment_vertical": "center"
+                                  }
+                                ],
+                                "margins": { "right": 8 },
+                                "actions": [
+                                  {
+                                    "log_id": "select_size",
+                                    "typed": {
+                                      "type": "set_variable",
+                                      "variable_name": "selected_size_index",
+                                      "value": { "type": "integer", "value": "@{index}" }
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "container",
+                "orientation": "vertical",
+                "height": { "type": "fixed", "value": 440 },
+                "items": [
+                  {
+                    "type": "gallery",
+                    "orientation": "vertical",
+                    "height": { "type": "match_parent" },
+                    "item_builder": {
+                      "data": "@{products}",
+                      "data_element_name": "product",
+                      "prototypes": [
+                        {
+                          "div": {
+                            "type": "container",
+                            "orientation": "horizontal",
+                            "paddings": {
+                              "left": 12,
+                              "right": 12,
+                              "top": 12,
+                              "bottom": 12
+                            },
+                            "border": { "corner_radius": 10 },
+                            "background": [{ "type": "solid", "color": "#FFFFFF" }],
+                            "shadow": { "type": "elevation", "elevation": 1 },
+                            "margins": { "bottom": 12 },
+                            "items": [
+                              {
+                                "type": "image",
+                                "image_url": "@{product.getString('image_url')}",
+                                "width": { "type": "fixed", "value": 84 },
+                                "height": { "type": "fixed", "value": 84 },
+                                "content_mode": "scale_to_fit",
+                                "border": { "corner_radius": 8 },
+                                "margins": { "right": 12 }
+                              },
+                              {
+                                "type": "container",
+                                "orientation": "vertical",
+                                "flex": 1,
+                                "items": [
+                                  {
+                                    "type": "container",
+                                    "orientation": "horizontal",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "@{product.getString('title')}",
+                                        "font_size": 14,
+                                        "font_weight": "medium",
+                                        "flex": 1,
+                                        "text_color": "#111111"
+                                      },
+                                      {
+                                        "type": "container",
+                                        "paddings": {
+                                          "left": 10,
+                                          "right": 10,
+                                          "top": 6,
+                                          "bottom": 6
+                                        },
+                                        "border": { "corner_radius": 12 },
+                                        "background": [
+                                          { "type": "solid", "color": "#E8F9EE" }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "@{product.getString('status')}",
+                                            "font_size": 11,
+                                            "text_color": "#0A7A2A"
+                                          }
+                                        ],
+                                        "align_self_horizontal": "right"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "@{product.getString('subtitle')}",
+                                    "font_size": 12,
+                                    "text_color": "#5A5A5A",
+                                    "margins": { "top": 6 }
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "@{product.getString('stock_text')}",
+                                    "font_size": 13,
+                                    "text_color": "#0B84A5",
+                                    "margins": { "top": 8 }
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "@{product.getString('location_text')}",
+                                    "font_size": 12,
+                                    "text_color": "#7A7A7A",
+                                    "margins": { "top": 10 }
+                                  }
+                                ]
+                              }
+                            ],
+                            "actions": [
+                              {
+                                "log_id": "open_product",
+                                "typed": {
+                                  "type": "log",
+                                  "message": "@{product.getString('id')}"
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-09T00:00:00.000Z"
+}

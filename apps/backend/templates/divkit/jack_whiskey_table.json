@@ -1,0 +1,204 @@
+{
+  "id": "jack_whiskey_table",
+  "template": {
+  "card": {
+    "log_id": "jack_whiskey_table",
+    "variables": [
+      { "type": "integer", "name": "low_stock_count", "value": 2 },
+      { "type": "integer", "name": "table_width", "value": 920 },
+      {
+        "type": "array",
+        "name": "products",
+        "value": [
+          {
+            "id": "blackberry",
+            "name": "Jack Daniel’s Tennessee Whiskey Blackberry 1L",
+            "sizes": "750ml (Single), 50ml (Pack)",
+            "stock_level": 15,
+            "stock_text": "15 units",
+            "stock_badge_color": "#E6F8EE",
+            "stock_badge_text_color": "#0A7A2A",
+            "location": "Warehouse A",
+            "image_url": "https://picsum.photos/seed/jack-blackberry/600/400"
+          },
+          {
+            "id": "honey",
+            "name": "Jack Daniel’s Tennessee Honey 1L",
+            "sizes": "700ml, 1L",
+            "stock_level": 12,
+            "stock_text": "12 units",
+            "stock_badge_color": "#FFF4D6",
+            "stock_badge_text_color": "#A66B00",
+            "location": "Warehouse B",
+            "image_url": "https://picsum.photos/seed/jack-honey/600/400"
+          },
+          {
+            "id": "apple",
+            "name": "Jack Daniel’s Tennessee Apple 1L",
+            "sizes": "700ml, 1L",
+            "stock_level": 8,
+            "stock_text": "8 units",
+            "stock_badge_color": "#E6F8EE",
+            "stock_badge_text_color": "#0A7A2A",
+            "location": "Warehouse B",
+            "image_url": "https://picsum.photos/seed/jack-apple/600/400"
+          },
+          {
+            "id": "single_barrel",
+            "name": "Jack Daniel’s Single Barrel 1L",
+            "sizes": "700ml, 1L",
+            "stock_level": 4,
+            "stock_text": "4 units",
+            "stock_badge_color": "#FFF4D6",
+            "stock_badge_text_color": "#A66B00",
+            "location": "Warehouse C",
+            "image_url": "https://picsum.photos/seed/jack-single-barrel/600/400"
+          }
+        ]
+      },
+      { "type": "integer", "name": "selected_index", "value": 0 }
+    ],
+    "states": [
+      {
+        "state_id": 0,
+        "div": {
+          "type": "container",
+          "orientation": "vertical",
+          "paddings": { "left": 16, "right": 16, "top": 16, "bottom": 16 },
+          "background": [{ "type": "solid", "color": "#FFFFFF" }],
+          "items": [
+            {
+              "type": "text",
+              "text": "Yes, Jack Daniel’s whiskey variants are currently available in stock.",
+              "font_size": 14,
+              "text_color": "#333333",
+              "margins": { "bottom": 8 }
+            },
+            {
+              "type": "container",
+              "orientation": "horizontal",
+              "items": [
+                {
+                  "type": "container",
+                  "paddings": { "left": 10, "right": 10, "top": 6, "bottom": 6 },
+                  "border": { "corner_radius": 20 },
+                  "background": [{ "type": "solid", "color": "#FFF4D6" }],
+                  "items": [
+                    {
+                      "type": "text",
+                      "text": "ⓘ @{low_stock_count} products running low on stock",
+                      "font_size": 13,
+                      "text_color": "#A66B00"
+                    }
+                  ],
+                  "margins": { "bottom": 12 }
+                }
+              ]
+            },
+            {
+              "type": "gallery",
+              "orientation": "horizontal",
+              "height": { "type": "fixed", "value": 420 },
+              "item_builder": {
+                "data": [{ "id": "table_view" }],
+                "data_element_name": "tableItem",
+                "prototypes": [
+                  {
+                    "div": {
+                      "type": "container",
+                      "orientation": "vertical",
+                      "width": { "type": "expression", "value": "@{table_width}" },
+                      "background": [{ "type": "solid", "color": "#FFFFFF" }],
+                      "items": [
+                        {
+                          "type": "container",
+                          "orientation": "horizontal",
+                          "background": [{ "type": "solid", "color": "#F5F6F7" }],
+                          "paddings": { "left": 12, "right": 12, "top": 10, "bottom": 10 },
+                          "items": [
+                            { "type": "text", "text": "Model", "font_size": 14, "font_weight": "medium", "flex": 3 },
+                            { "type": "text", "text": "Sizes Available", "font_size": 14, "font_weight": "medium", "flex": 3 },
+                            { "type": "text", "text": "Stock Level", "font_size": 14, "font_weight": "medium", "flex": 2, "text_alignment_horizontal": "center" },
+                            { "type": "text", "text": "Location", "font_size": 14, "font_weight": "medium", "flex": 2, "text_alignment_horizontal": "center" }
+                          ]
+                        },
+                        {
+                          "type": "container",
+                          "orientation": "vertical",
+                          "item_builder": {
+                            "data": "@{products}",
+                            "data_element_name": "item",
+                            "prototypes": [
+                              {
+                                "div": {
+                                  "type": "container",
+                                  "orientation": "horizontal",
+                                  "paddings": { "left": 12, "right": 12, "top": 12, "bottom": 12 },
+                                  "items": [
+                                    {
+                                      "type": "container",
+                                      "flex": 3,
+                                      "items": [
+                                        {
+                                          "type": "text",
+                                          "text": "@{item.getString('name')}",
+                                          "font_size": 13,
+                                          "text_color": "#0B63D8",
+                                          "text_alignment_vertical": "center",
+                                          "actions": [
+                                            {
+                                              "log_id": "open_product",
+                                              "payload": { "event": "open_product", "productId": "@{item.getString('id')}" }
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    },
+                                    { "type": "text", "text": "@{item.getString('sizes')}", "font_size": 13, "flex": 3 },
+                                    {
+                                      "type": "container",
+                                      "flex": 2,
+                                      "items": [
+                                        {
+                                          "type": "container",
+                                          "paddings": { "left": 10, "right": 10, "top": 6, "bottom": 6 },
+                                          "border": { "corner_radius": 16 },
+                                          "background": [{ "type": "solid", "color": "@{item.getString('stock_badge_color')}" }],
+                                          "items": [
+                                            { "type": "text", "text": "@{item.getString('stock_text')}", "font_size": 13, "text_color": "@{item.getString('stock_badge_text_color')}", "text_alignment_horizontal": "center" }
+                                          ],
+                                          "margins": { "right": 12 }
+                                        }
+                                      ],
+                                      "text_alignment_horizontal": "center"
+                                    },
+                                    { "type": "text", "text": "@{item.getString('location')}", "font_size": 13, "flex": 2, "text_alignment_horizontal": "center" }
+                                  ],
+                                  "border": { "bottom": { "color": "#EFEFEF", "width": 1 } }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "text",
+              "text": "Use horizontal scroll to view full table on smaller screens.",
+              "font_size": 12,
+              "text_color": "#666666",
+              "margins": { "top": 12 }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "templates": {}
+},
+  "savedAt": "2025-12-08T08:43:53.930Z"
+}

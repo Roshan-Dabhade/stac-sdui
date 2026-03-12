@@ -1,0 +1,350 @@
+{
+  "id": "jack_whiskey_flavors",
+  "template": {
+    "card": {
+      "log_id": "jack_whiskey_flavors",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "orientation": "vertical",
+            "paddings": {
+              "left": 16,
+              "right": 16,
+              "top": 16,
+              "bottom": 16
+            },
+            "background": [
+              {
+                "type": "solid",
+                "color": "#FFFFFF"
+              }
+            ],
+            "items": [
+              {
+                "type": "text",
+                "text": "Jack Daniel’s Tennessee Whiskey 1L is currently in stock, with 15 bottles available in the storeroom.",
+                "font_size": 14,
+                "text_color": "#333333",
+                "line_height": 20,
+                "margins": {
+                  "bottom": 12
+                }
+              },
+              {
+                "type": "text",
+                "text": "Available Flavors",
+                "font_size": 14,
+                "font_weight": "medium",
+                "text_color": "#000000",
+                "margins": {
+                  "bottom": 8
+                }
+              },
+              {
+                "type": "gallery",
+                "orientation": "horizontal",
+                "height": {
+                  "type": "fixed",
+                  "value": 140
+                },
+                "item_builder": {
+                  "data": "@{products}",
+                  "data_element_name": "item",
+                  "prototypes": [
+                    {
+                      "div": {
+                        "type": "container",
+                        "orientation": "vertical",
+                        "width": {
+                          "type": "fixed",
+                          "value": 120
+                        },
+                        "paddings": {
+                          "top": 8,
+                          "bottom": 8,
+                          "left": 8,
+                          "right": 8
+                        },
+                        "margins": {
+                          "right": 12
+                        },
+                        "border": {
+                          "corner_radius": 8,
+                          "stroke": {
+                            "color": "@{index == selected_index ? '#28C76F' : '#EDEFF2'}",
+                            "width": 2
+                          }
+                        },
+                        "background": [
+                          {
+                            "type": "solid",
+                            "color": "#F5F5F5"
+                          }
+                        ],
+                        "items": [
+                          {
+                            "type": "container",
+                            "orientation": "vertical",
+                            "items": [
+                              {
+                                "type": "image",
+                                "image_url": "@{item.getUrl('image_url')}",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 80
+                                },
+                                "content_mode": "scale_to_fill",
+                                "border": {
+                                  "corner_radius": 6
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "fixed",
+                                  "value": 18
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 18
+                                },
+                                "border": {
+                                  "corner_radius": 9
+                                },
+                                "background": [
+                                  {
+                                    "type": "solid",
+                                    "color": "@{index == selected_index ? '#28C76F' : 'transparent'}"
+                                  }
+                                ],
+                                "align_items": "center",
+                                "justify_content": "center",
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "✓",
+                                    "font_size": 14,
+                                    "text_color": "#FFFFFF",
+                                    "text_alignment_horizontal": "center",
+                                    "text_alignment_vertical": "center"
+                                  }
+                                ],
+                                "align_self_horizontal": "right",
+                                "margins": {
+                                  "top": -72,
+                                  "right": 10
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "text",
+                            "text": "@{item.getString('flavor')}",
+                            "font_size": 12,
+                            "text_alignment_horizontal": "center",
+                            "margins": {
+                              "top": 8
+                            }
+                          }
+                        ],
+                        "actions": [
+                          {
+                            "log_id": "select_flavor",
+                            "typed": {
+                              "type": "set_variable",
+                              "variable_name": "selected_index",
+                              "value": {
+                                "type": "integer",
+                                "value": "@{index}"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "margins": {
+                  "bottom": 16
+                }
+              },
+              {
+                "type": "container",
+                "paddings": {
+                  "left": 12,
+                  "right": 12,
+                  "top": 12,
+                  "bottom": 12
+                },
+                "border": {
+                  "corner_radius": 12
+                },
+                "background": [
+                  {
+                    "type": "solid",
+                    "color": "#F7F7F9"
+                  }
+                ],
+                "items": [
+                  {
+                    "type": "container",
+                    "orientation": "horizontal",
+                    "items": [
+                      {
+                        "type": "text",
+                        "text": "@{getStringFromDict(getDictFromArray(products, selected_index), 'name')}",
+                        "font_size": 16,
+                        "font_weight": "medium",
+                        "flex": 1
+                      },
+                      {
+                        "type": "container",
+                        "paddings": {
+                          "left": 10,
+                          "right": 10,
+                          "top": 4,
+                          "bottom": 4
+                        },
+                        "border": {
+                          "corner_radius": 12
+                        },
+                        "background": [
+                          {
+                            "type": "solid",
+                            "color": "#C8F7C5"
+                          }
+                        ],
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "@{getStringFromDict(getDictFromArray(products, selected_index), 'status')}",
+                            "font_size": 11,
+                            "text_color": "#0A7A2A",
+                            "text_alignment_horizontal": "center"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "@{getStringFromDict(getDictFromArray(products, selected_index), 'stock_text')}",
+                    "font_size": 14,
+                    "text_color": "#1A1A1A",
+                    "margins": {
+                      "top": 8
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "@{getStringFromDict(getDictFromArray(products, selected_index), 'sizes_text')}",
+                    "font_size": 13,
+                    "text_color": "#444444",
+                    "margins": {
+                      "top": 6
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "@{getStringFromDict(getDictFromArray(products, selected_index), 'location_text')}",
+                    "font_size": 12,
+                    "text_color": "#666666",
+                    "margins": {
+                      "top": 10,
+                      "bottom": 10
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image_url": "@{getUrlFromDict(getDictFromArray(products, selected_index), 'image_url')}",
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "fixed",
+                      "value": 220
+                    },
+                    "content_mode": "scale_to_fit",
+                    "border": {
+                      "corner_radius": 10
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "variables": [
+        {
+          "type": "array",
+          "name": "products",
+          "value": [
+            {
+              "id": "blackberry",
+              "flavor": "Blackberry",
+              "name": "Jack Daniel’s Tennessee Whiskey Blackberry 1L",
+              "status": "In Stock",
+              "stock_text": "In Stock – 15 bottles",
+              "sizes_text": "Available Sizes – 750ml (Single), 50ml (Pack)",
+              "location_text": "Warehouse: A · Aisle: B2 · Shelf: Level 3",
+              "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s"
+            },
+            {
+              "id": "honey",
+              "flavor": "Honey",
+              "name": "Jack Daniel’s Tennessee Honey 1L",
+              "status": "In Stock",
+              "stock_text": "In Stock – 12 bottles",
+              "sizes_text": "Available Sizes – 700ml, 1L",
+              "location_text": "Warehouse: A · Aisle: C1 · Shelf: Level 2",
+              "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s"
+            },
+            {
+              "id": "apple",
+              "flavor": "Apple",
+              "name": "Jack Daniel’s Tennessee Apple 1L",
+              "status": "In Stock",
+              "stock_text": "In Stock – 8 bottles",
+              "sizes_text": "Available Sizes – 700ml, 1L",
+              "location_text": "Warehouse: B · Aisle: A4 · Shelf: Level 1",
+              "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s"
+            },
+            {
+              "id": "single_barrel",
+              "flavor": "Single Barrel",
+              "name": "Jack Daniel’s Single Barrel 1L",
+              "status": "Limited",
+              "stock_text": "In Stock – 4 bottles",
+              "sizes_text": "Available Sizes – 700ml, 1L",
+              "location_text": "Warehouse: B · Aisle: D3 · Shelf: Level 2",
+              "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s"
+            },
+            {
+              "id": "limited",
+              "flavor": "Limited",
+              "name": "Jack Daniel’s Limited Edition 1L",
+              "status": "Limited",
+              "stock_text": "In Stock – 2 bottles",
+              "sizes_text": "Available Sizes – 700ml",
+              "location_text": "Warehouse: C · Aisle: F1 · Shelf: Level 1",
+              "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s"
+            }
+          ]
+        },
+        {
+          "type": "integer",
+          "name": "selected_index",
+          "value": 0
+        }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-10T13:48:32.865Z"
+}

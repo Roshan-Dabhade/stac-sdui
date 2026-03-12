@@ -1,0 +1,13 @@
+{
+  "payload": {
+    "title": "Jack Daniel’s Tennessee Whiskey Blackberry 1 liters",
+    "sizes": "750ml (Single), 50ml (Pack)",
+    "stock": { "status": "In Stock", "count": 15 },
+    "location": {
+      "warehouse": "A",
+      "aisle": "B2",
+      "shelf": "Level 3"
+    },
+    "image": "https://example.com/blackberry.png"
+  }
+}

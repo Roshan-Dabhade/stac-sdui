@@ -1,0 +1,26 @@
+{
+  "id": "custom_bottom_sheet",
+  "payload": {
+    "model": "Owala FreeSip",
+    "products": [
+      {
+        "title": "Stainless Steel Water Bottle",
+        "subtitle": "Owala 24 oz. FreeSip",
+        "stock": 24,
+        "warehouse": "A",
+        "aisle": "B2",
+        "shelf": "Level 2",
+        "image": "https://picsum.photos/seed/owala24/200/200"
+      },
+      {
+        "title": "Stainless Steel Water Bottle",
+        "subtitle": "Owala 32 oz. FreeSip",
+        "stock": 40,
+        "warehouse": "A",
+        "aisle": "B2",
+        "shelf": "Level 3",
+        "image": "https://picsum.photos/seed/owala32/200/200"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "type": "scaffold",
+  "appBar": {
+    "type": "appBar",
+    "title": {
+      "type": "text",
+      "data": "Product List"
+    }
+  },
+  "body": {
+    "type": "stateful",
+    "initialState": {
+      "selectedType": "electronics"
+    },
+    "child": {
+      "type": "column",
+      "children": [
+        {
+          "type": "row",
+          "mainAxisAlignment": "spaceEvenly",
+          "children": [
+            {
+              "type": "button",
+              "text": "Electronics",
+              "onPressed": {
+                "type": "setState",
+                "state": {
+                  "selectedType": "electronics"
+                }
+              }
+            },
+            {
+              "type": "button",
+              "text": "Accessories",
+              "onPressed": {
+                "type": "setState",
+                "state": {
+                  "selectedType": "accessories"
+                }
+              }
+            }
+          ]
+        },
+
+        {
+          "type": "sizedBox",
+          "height": 16
+        },
+
+        {
+          "type": "dynamicView",
+          "request": {
+            "url": "http://localhost:4000/api/messages/products",
+            "method": "get"
+          },
+          "targetPath": "{{selectedType}}",
+          "template": {
+            "type": "listView",
+            "itemTemplate": {
+              "type": "container",
+              "margin": { "bottom": 12 },
+              "padding": 12,
+              "decoration": {
+                "borderRadius": 12,
+                "color": "#F4F6FA"
+              },
+              "child": {
+                "type": "column",
+                "crossAxisAlignment": "start",
+                "children": [
+                  {
+                    "type": "text",
+                    "data": "{{name}}",
+                    "style": {
+                      "fontSize": 16,
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "data": "{{price}}",
+                    "style": {
+                      "color": "#666666"
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

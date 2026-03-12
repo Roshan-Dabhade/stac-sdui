@@ -1,0 +1,85 @@
+{
+  "type": "container",
+  "padding": 16,
+  "height": 500,
+  "decoration": {
+    "color": "#FFFFFF",
+    "borderRadius": {
+      "topLeft": 24,
+      "topRight": 24,
+      "bottomLeft": 24,
+      "bottomRight": 24
+    }
+  },
+  "child": {
+    "type": "column",
+    "children": [
+      {
+        "type": "row",
+        "margin": {
+          "bottom": 12
+        },
+        "children": [
+          {
+            "type": "gestureDetector",
+            "onTap": {
+              "actionType": "navigate",
+              "navigationStyle": "pop"
+            },
+            "child": {
+              "type": "container",
+              "padding": 0,
+              "margin": {
+                "right": 6
+              },
+              "child": {
+                "type": "image",
+                "src": "https://cdn-icons-png.flaticon.com/512/3114/3114883.png",
+                "width": 18,
+                "height": 18,
+                "fit": "contain"
+              }
+            }
+          },
+          {
+            "type": "container",
+            "child": {
+              "type": "text",
+              "data": "{{clicked_model}}",
+              "style": {
+                "fontSize": 18
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "container",
+        "padding": {
+          "top": 8,
+          "bottom": 8
+        },
+        "child": {
+          "type": "divider",
+          "thickness": 1,
+          "height": 1,
+          "margin": {
+            "bottom": 6,
+            "top": 6
+          },
+          "color": "#e3e3e3"
+        }
+      },
+      {
+        "type": "expanded",
+        "child": {
+          "type": "templateResolver",
+          "nextTemplateToOpen": "{{next_template_to_open}}",
+          "model": "{{clicked_model}}",
+          "sizes": "{{clicked_sizes}}",
+          "apiUrl": "http://mock-api/images"
+        }
+      }
+    ]
+  }
+}

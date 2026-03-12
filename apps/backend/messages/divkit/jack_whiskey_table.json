@@ -1,0 +1,59 @@
+{
+  "id": "jack_whiskey_table",
+  "templateId": "jack_whiskey_table",
+  "payload": {
+    "low_stock_count": 2,
+    "selected_index": 0,
+    "products": [
+      {
+        "id": "blackberry",
+        "name": "Jack Daniel’s Tennessee Whiskey Blackberry 1L",
+        "sizes": "750ml (Single), 50ml (Pack)",
+        "stock_level": 20,
+        "stock_text": "20 units",
+        "stock_badge_color": "#E6F8EE",
+        "stock_badge_text_color": "#0A7A2A",
+        "location": "Warehouse A",
+        "link_url": "https://example.com/product/blackberry",
+        "image_url": "https://picsum.photos/seed/jack-blackberry/600/400"
+      },
+      {
+        "id": "honey",
+        "name": "Jack Daniel’s Tennessee Honey 1L",
+        "sizes": "700ml, 1L",
+        "stock_level": 12,
+        "stock_text": "12 units",
+        "stock_badge_color": "#FFF4D6",
+        "stock_badge_text_color": "#A66B00",
+        "location": "Warehouse B",
+        "link_url": "https://example.com/product/honey",
+        "image_url": "https://picsum.photos/seed/jack-honey/600/400"
+      },
+      {
+        "id": "apple",
+        "name": "Jack Daniel’s Tennessee Apple 1L",
+        "sizes": "700ml, 1L",
+        "stock_level": 8,
+        "stock_text": "8 units",
+        "stock_badge_color": "#E6F8EE",
+        "stock_badge_text_color": "#0A7A2A",
+        "location": "Warehouse B",
+        "link_url": "https://example.com/product/apple",
+        "image_url": "https://picsum.photos/seed/jack-apple/600/400"
+      },
+      {
+        "id": "single_barrel",
+        "name": "Jack Daniel’s Single Barrel 1L",
+        "sizes": "700ml, 1L",
+        "stock_level": 4,
+        "stock_text": "4 units",
+        "stock_badge_color": "#FFF4D6",
+        "stock_badge_text_color": "#A66B00",
+        "location": "Warehouse C",
+        "link_url": "https://example.com/product/single_barrel",
+        "image_url": "https://picsum.photos/seed/jack-single-barrel/600/400"
+      }
+    ]
+  },
+  "timestamp": "2025-12-08T13:00:00Z"
+}

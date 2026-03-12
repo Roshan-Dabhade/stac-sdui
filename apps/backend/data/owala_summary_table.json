@@ -1,0 +1,78 @@
+{
+  "table": {
+    "rows": [
+      {
+        "model": "Owala FreeSip",
+        "sizes": "24oz, 32oz, 40oz",
+        "stock": 240,
+        "location": "Warehouse A",
+        "next_template": "owalaSizeTabs",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Tumblers",
+        "sizes": "12oz, 24oz",
+        "stock": 20,
+        "location": "Warehouse B",
+        "next_template": "imageGallery",
+        "isImageGallery": true,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Marvel Variant",
+        "sizes": "12oz, 32oz",
+        "stock": 180,
+        "location": "Warehouse B",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Stainless Steel",
+        "sizes": "20oz, 40oz",
+        "stock": 110,
+        "location": "Warehouse A",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Kids Edition",
+        "sizes": "12oz, 16oz",
+        "stock": 114,
+        "location": "Warehouse A",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Sport Bottle",
+        "sizes": "16oz, 24oz",
+        "stock": 140,
+        "location": "Warehouse A",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Insulated Flask",
+        "sizes": "8oz, 10oz",
+        "stock": 130,
+        "location": "Warehouse A",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      },
+      {
+        "model": "Owala Limited Edition",
+        "sizes": "32oz, 64oz",
+        "stock": 50,
+        "location": "Warehouse A",
+        "next_template": "owala_summary_table",
+        "isImageGallery": false,
+        "showDialog": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "type": "listView",
+  "padding": {
+    "bottom": 12
+  },
+  "itemTemplate": {
+    "type": "gestureDetector",
+    "child": {
+      "type": "container",
+      "padding": 8,
+      "margin": {
+        "left": 6,
+        "right": 6,
+        "bottom": 6
+      },
+      "decoration": {
+        "border": {
+          "color": "#e8e8e8",
+          "width": 1
+        },
+        "borderRadius": 8
+      },
+      "child": {
+        "type": "row",
+        "crossAxisAlignment": "start",
+        "children": [
+          {
+            "type": "image",
+            "src": "{{productImg}}",
+            "width": 48,
+            "height": 85,
+            "fit": "contain"
+          },
+          {
+            "type": "expanded",
+            "child": {
+              "type": "container",
+              "padding": 8,
+              "child": {
+                "type": "column",
+                "crossAxisAlignment": "start",
+                "children": [
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "expanded",
+                        "child": {
+                          "type": "text",
+                          "data": "{{title}}",
+                          "softWrap": true,
+                          "maxLines": 2,
+                          "overflow": "clip",
+                          "style": {
+                            "fontSize": 14,
+                            "fontWeight": "bold",
+                            "color": "#242424"
+                          }
+                        }
+                      },
+                      {
+                        "type": "spacer"
+                      },
+                      {
+                        "type": "conditional",
+                        "condition": "{{availableStock}} > 20",
+                        "ifTrue": {
+                          "type": "container",
+                          "padding": {
+                            "left": 8,
+                            "right": 8,
+                            "top": 4,
+                            "bottom": 4
+                          },
+                          "decoration": {
+                            "color": "#cceaeb",
+                            "borderRadius": 24,
+                            "border": {
+                              "color": "#7ccfb9",
+                              "width": 1
+                            }
+                          },
+                          "child": {
+                            "type": "text",
+                            "data": "In stock",
+                            "style": {
+                              "color": "#2b9404",
+                              "fontSize": 12
+                            }
+                          }
+                        },
+                        "ifFalse": {
+                          "type": "conditional",
+                          "condition": "{{availableStock}} == 0",
+                          "ifTrue": {
+                            "type": "container",
+                            "child": {
+                              "type": "container",
+                              "padding": {
+                                "left": 8,
+                                "right": 8,
+                                "top": 4,
+                                "bottom": 4
+                              },
+                              "decoration": {
+                                "color": "#fcbbbb",
+                                "borderRadius": 24,
+                                "border": {
+                                  "color": "#cc0404",
+                                  "width": 1
+                                }
+                              },
+                              "child": {
+                                "type": "text",
+                                "data": "Out of Stock",
+                                "style": {
+                                  "color": "#cc0404",
+                                  "fontSize": 12
+                                }
+                              }
+                            }
+                          },
+                          "ifFalse": {
+                            "type": "container",
+                            "child": {
+                              "type": "container",
+                              "padding": {
+                                "left": 8,
+                                "right": 8,
+                                "top": 4,
+                                "bottom": 4
+                              },
+                              "decoration": {
+                                "color": "#faecb4",
+                                "borderRadius": 24,
+                                "border": {
+                                  "color": "#ebce65",
+                                  "width": 1
+                                }
+                              },
+                              "child": {
+                                "type": "text",
+                                "data": "Low Stock",
+                                "style": {
+                                  "color": "#f5b400",
+                                  "fontSize": 12
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "data": "{{description}}",
+                    "style": {
+                      "fontSize": 12,
+                      "color": "#242424"
+                    }
+                  },
+                  {
+                    "type": "sizedBox",
+                    "height": 6
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "text",
+                        "data": "In Stock - ",
+                        "style": {
+                          "fontSize": 12,
+                          "fontWeight": "bold"
+                        }
+                      },
+                      {
+                        "type": "conditional",
+                        "condition": "{{availableStock}} > 20",
+                        "ifTrue": {
+                          "type": "container",
+                          "child": {
+                            "type": "text",
+                            "data": "{{availableStock}} available",
+                            "style": {
+                              "fontSize": 12,
+                              "color": "#2b9404",
+                              "fontWeight": "bold"
+                            }
+                          }
+                        },
+                        "ifFalse": {
+                          "type": "container",
+                          "child": {
+                            "type": "text",
+                            "data": "{{availableStock}} available",
+                            "style": {
+                              "fontSize": 12,
+                              "color": "#D32F2F",
+                              "fontWeight": "bold"
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "sizedBox",
+                    "height": 2
+                  },
+                  {
+                    "type": "row",
+                    "children": [
+                      {
+                        "type": "text",
+                        "data": "Colors",
+                        "style": {
+                          "fontSize": 12,
+                          "fontWeight": "bold"
+                        }
+                      },
+                      {
+                        "type": "sizedBox",
+                        "width": 8
+                      },
+                      {
+                        "type": "colorList",
+                        "data": "{{color}}"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "sizedBox",
+                    "height": 2
+                  },
+                  {
+                    "type": "sizedBox",
+                    "width": "infinity",
+                    "child": {
+                      "type": "container",
+                      "margin": {
+                        "top": 4
+                      },
+                      "padding": {
+                        "left": 6,
+                        "right": 6,
+                        "top": 4,
+                        "bottom": 4
+                      },
+                      "decoration": {
+                        "color": "#f7f9fa",
+                        "borderRadius": 6
+                      },
+                      "child": {
+                        "type": "wrap",
+                        "spacing": 10,
+                        "runSpacing": 6,
+                        "crossAxisAlignment": "center",
+                        "children": [
+                          {
+                            "type": "custom_icon",
+                            "icon": "location_on",
+                            "iconType": "material",
+                            "variant": "outlined",
+                            "size": 15,
+                            "color": "#000000"
+                          },
+                          {
+                            "type": "row",
+                            "mainAxisSize": "min",
+                            "children": [
+                              {
+                                "type": "text",
+                                "data": "Warehouse:",
+                                "style": {
+                                  "fontSize": 12
+                                }
+                              },
+                              {
+                                "type": "sizedBox",
+                                "width": 4
+                              },
+                              {
+                                "type": "text",
+                                "data": "{{location.warehouse}}",
+                                "style": {
+                                  "fontSize": 12,
+                                  "fontWeight": "bold"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "row",
+                            "mainAxisSize": "min",
+                            "children": [
+                              {
+                                "type": "text",
+                                "data": "Aisle:",
+                                "style": {
+                                  "fontSize": 12
+                                }
+                              },
+                              {
+                                "type": "sizedBox",
+                                "width": 4
+                              },
+                              {
+                                "type": "text",
+                                "data": "{{location.aisle}}",
+                                "style": {
+                                  "fontSize": 12,
+                                  "fontWeight": "bold"
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "row",
+                            "mainAxisSize": "min",
+                            "children": [
+                              {
+                                "type": "text",
+                                "data": "Shelf:",
+                                "style": {
+                                  "fontSize": 12
+                                }
+                              },
+                              {
+                                "type": "sizedBox",
+                                "width": 4
+                              },
+                              {
+                                "type": "text",
+                                "data": "{{location.shelf}}",
+                                "style": {
+                                  "fontSize": 12,
+                                  "fontWeight": "bold"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "electronics": [
+    { "name": "iPhone 15", "price": "$999" },
+    { "name": "MacBook Pro", "price": "$1999" }
+  ],
+  "accessories": [
+    { "name": "AirPods", "price": "$199" },
+    { "name": "MagSafe Charger", "price": "$49" }
+  ]
+}

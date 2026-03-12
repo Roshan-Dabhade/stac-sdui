@@ -1,0 +1,60 @@
+{
+  "id": "owala_summary_table",
+  "payload": {
+    "table": {
+      "rows": [
+        {
+          "model": "Owala FreeSip",
+          "sizes": "24oz, 32oz, 40oz",
+          "stock": { "label": "240 units", "color": "#E6F7F1" },
+          "location": "Warehouse A",
+          "next_template": "owalaSizeTabs"
+        },
+        {
+          "model": "Owala Tumblers",
+          "sizes": "12oz, 24oz",
+          "stock": { "label": "20 units", "color": "#FFF9E6" },
+          "location": "Warehouse B",
+          "next_template": "imageGallery"
+        },
+        {
+          "model": "Owala Marvel Variant",
+          "sizes": "12oz, 32oz",
+          "stock": { "label": "180 units", "color": "#E6F7F1" },
+          "location": "Warehouse B",
+          "next_template": "owala_summary_table"
+        },
+        {
+          "model": "Owala Stainless Steel",
+          "sizes": "20oz, 40oz",
+          "stock": { "label": "110 units", "color": "#E6F7F1" },
+          "location": "Warehouse A"
+        },
+        {
+          "model": "Owala Kids Edition",
+          "sizes": "12oz, 16oz",
+          "stock": { "label": "114 units", "color": "#E6F7F1" },
+          "location": "Warehouse A"
+        },
+        {
+          "model": "Owala Sport Bottle",
+          "sizes": "16oz, 24oz",
+          "stock": { "label": "140 units", "color": "#E6F7F1" },
+          "location": "Warehouse A"
+        },
+        {
+          "model": "Owala Insulated Flask",
+          "sizes": "8oz, 10oz",
+          "stock": { "label": "130 units", "color": "#E6F7F1" },
+          "location": "Warehouse A"
+        },
+        {
+          "model": "Owala Limited Edition",
+          "sizes": "32oz, 64oz",
+          "stock": { "label": "50 units", "color": "#FFF9E6" },
+          "location": "Warehouse A"
+        }
+      ]
+    }
+  }
+}

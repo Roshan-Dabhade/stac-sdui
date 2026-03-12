@@ -1,0 +1,346 @@
+{
+  "type": "container",
+  "padding": {
+    "left": 16.0,
+    "right": 16.0
+  },
+  "child": {
+    "type": "singleChildScrollView",
+    "scrollDirection": "horizontal",
+    "child": {
+      "type": "dynamicView",
+      "request": {
+        "url": "http://localhost:4000/api/ui-data/owala_summary_table",
+        "method": "get"
+      },
+      "loaderWidget": {
+        "type": "container",
+        "constraints": {
+          "minHeight": 200
+        }
+      },
+      "targetPath": "table.rows",
+      "template": {
+        "type": "table",
+        "margin": {
+          "left": 6,
+          "right": 6
+        },
+        "border": {
+          "color": "#c4c8cb",
+          "width": 1,
+          "margin": {
+            "left": 6
+          },
+          "borderRadius": 6
+        },
+        "columnWidths": {
+          "1": {
+            "type": "fixedColumnWidth",
+            "value": 200
+          }
+        },
+        "defaultColumnWidth": {
+          "type": "fixedColumnWidth",
+          "value": 200
+        },
+        "children": [
+          {
+            "type": "tableRow",
+            "children": [
+              {
+                "type": "tableCell",
+                "child": {
+                  "type": "container",
+                  "color": "#E0E0E0",
+                  "padding": 10,
+                  "child": {
+                    "type": "text",
+                    "data": "Model",
+                    "style": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "tableCell",
+                "child": {
+                  "type": "container",
+                  "color": "#E0E0E0",
+                  "padding": 10,
+                  "child": {
+                    "type": "text",
+                    "data": "Sizes",
+                    "style": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "tableCell",
+                "child": {
+                  "type": "container",
+                  "color": "#E0E0E0",
+                  "padding": 10,
+                  "child": {
+                    "type": "text",
+                    "data": "Stock",
+                    "style": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "tableCell",
+                "child": {
+                  "type": "container",
+                  "color": "#E0E0E0",
+                  "padding": 10,
+                  "child": {
+                    "type": "text",
+                    "data": "Location",
+                    "style": {
+                      "fontWeight": "bold"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "itemTemplate": {
+          "type": "tableRow",
+          "children": [
+            {
+              "type": "tableCell",
+              "child": {
+                "type": "padding",
+                "padding": 10,
+                "child": {
+                  "type": "conditional",
+                  "condition": "{{showDialog}} == false",
+                  "ifTrue": {
+                    "type": "gestureDetector",
+                    "onTap": {
+                      "actionType": "setValue",
+                      "values": [
+                        {
+                          "key": "clicked_model",
+                          "value": "{{model}}"
+                        },
+                        {
+                          "key": "clicked_sizes",
+                          "value": "{{sizes}}"
+                        },
+                        {
+                          "key": "next_template_to_open",
+                          "value": "{{next_template}}"
+                        }
+                      ],
+                      "action": {
+                        "actionType": "showModalBottomSheet",
+                        "isScrollControlled": true,
+                        "request": {
+                          "url": "http://localhost:4000/api/templates/by-name/custom_bottom_sheet",
+                          "method": "get"
+                        }
+                      }
+                    },
+                    "child": {
+                      "type": "text",
+                      "data": "{{model}}",
+                      "style": {
+                        "color": "#428AF5",
+                        "decoration": "underline"
+                      }
+                    }
+                  },
+                  "ifFalse": {
+                    "type": "gestureDetector",
+                    "onTap": {
+                      "actionType": "setValue",
+                      "values": [
+                        {
+                          "key": "clicked_model",
+                          "value": "{{model}}"
+                        },
+                        {
+                          "key": "clicked_sizes",
+                          "value": "{{sizes}}"
+                        },
+                        {
+                          "key": "next_template_to_open",
+                          "value": "{{next_template}}"
+                        }
+                      ],
+                      "action": {
+                        "actionType": "showDialog",
+                        "widget": {
+                          "type": "container",
+                          "width": "infinity",
+                          "height": 540,
+                          "margin": {
+                            "left": 12,
+                            "right": 12,
+                            "top": 40,
+                            "bottom": 40
+                          },
+                          "decoration": {
+                            "color": "#FFFFFF",
+                            "borderRadius": 24
+                          },
+                          "child": {
+                            "type": "networkWidget",
+                            "request": {
+                              "url": "http://localhost:4000/api/templates/by-name/custom_bottom_sheet",
+                              "method": "get"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "child": {
+                      "type": "text",
+                      "data": "{{model}}",
+                      "style": {
+                        "color": "#428AF5",
+                        "decoration": "underline"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "tableCell",
+              "child": {
+                "type": "padding",
+                "padding": 10,
+                "child": {
+                  "type": "text",
+                  "data": "{{sizes}}"
+                }
+              }
+            },
+            {
+              "type": "tableCell",
+              "child": {
+                "type": "center",
+                "child": {
+                  "type": "sizedBox",
+                  "width": 90,
+                  "child": {
+                    "type": "conditional",
+                    "condition": "{{stock}} > 20",
+                    "ifTrue": {
+                      "type": "container",
+                      "child": {
+                        "type": "container",
+                        "alignment": "center",
+                        "margin": {
+                          "top": 4
+                        },
+                        "padding": {
+                          "top": 6,
+                          "bottom": 6,
+                          "left": 4,
+                          "right": 4
+                        },
+                        "decoration": {
+                          "color": "#cae3cd",
+                          "borderRadius": 24,
+                          "border": {
+                            "color": "#2b9404",
+                            "width": 1
+                          }
+                        },
+                        "child": {
+                          "type": "text",
+                          "data": "{{stock}} units",
+                          "textAlign": "center",
+                          "maxLines": 1,
+                          "overflow": "ellipsis",
+                          "style": {
+                            "color": "#2b9404",
+                            "fontSize": 12
+                          }
+                        }
+                      }
+                    },
+                    "ifFalse": {
+                      "type": "container",
+                      "child": {
+                        "type": "container",
+                        "alignment": "center",
+                        "margin": {
+                          "top": 4
+                        },
+                        "padding": {
+                          "top": 6,
+                          "bottom": 6,
+                          "left": 4,
+                          "right": 4
+                        },
+                        "decoration": {
+                          "color": "#fabbbb",
+                          "borderRadius": 24,
+                          "border": {
+                            "color": "#D32F2F",
+                            "width": 1
+                          }
+                        },
+                        "child": {
+                          "type": "text",
+                          "data": "{{stock}} units",
+                          "textAlign": "center",
+                          "maxLines": 1,
+                          "overflow": "ellipsis",
+                          "style": {
+                            "color": "#D32F2F",
+                            "fontSize": 12
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "tableCell",
+              "child": {
+                "type": "padding",
+                "padding": 10,
+                "child": {
+                  "type": "row",
+                  "crossAxisAlignment": "center",
+                  "children": [
+                    {
+                      "type": "custom_icon",
+                      "icon": "location_on",
+                      "iconType": "material",
+                      "variant": "outlined",
+                      "size": 15,
+                      "color": "#000000"
+                    },
+                    {
+                      "type": "sizedBox",
+                      "width": 6
+                    },
+                    {
+                      "type": "text",
+                      "data": "{{location}}"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

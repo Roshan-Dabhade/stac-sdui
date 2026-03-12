@@ -1,0 +1,28 @@
+{
+  "type": "column",
+  "children": [
+    {
+      "type": "row",
+      "children": [
+        { "type": "text", "data": "User Name" },
+        { "type": "text", "data": "Role" }
+      ]
+    },
+    {
+      "type": "row",
+      "meta": { "intent": "open_user", "userId": "1" },
+      "children": [
+        { "type": "text", "data": "Alice" },
+        { "type": "text", "data": "Admin" }
+      ]
+    },
+    {
+      "type": "row",
+      "meta": { "intent": "open_user", "userId": "2" },
+      "children": [
+        { "type": "text", "data": "Bob" },
+        { "type": "text", "data": "Viewer" }
+      ]
+    }
+  ]
+}

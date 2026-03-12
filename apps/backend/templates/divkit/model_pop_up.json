@@ -1,0 +1,1379 @@
+{
+  "id": "model pop up",
+  "template": {
+    "card": {
+      "log_id": "model pop up",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "items": [
+              {
+                "type": "container",
+                "width": {
+                  "type": "match_parent"
+                },
+                "height": {
+                  "type": "wrap_content"
+                },
+                "alignment_horizontal": "center",
+                "alignment_vertical": "center",
+                "items": [
+                  {
+                    "type": "container",
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "wrap_content"
+                    },
+                    "orientation": "horizontal",
+                    "items": [
+                      {
+                        "type": "text",
+                        "text": "← ",
+                        "width": {
+                          "type": "fixed",
+                          "value": 20
+                        },
+                        "margins": {
+                          "right": 6
+                        },
+                        "height": {
+                          "constrained": false,
+                          "type": "wrap_content"
+                        },
+                        "font_size": 22,
+                        "line_height": 20,
+                        "alignment_vertical": "top"
+                      },
+                      {
+                        "type": "text",
+                        "text": "Owala FreeSip",
+                        "font_size": 22,
+                        "width": {
+                          "type": "wrap_content",
+                          "constrained": true
+                        },
+                        "height": {
+                          "type": "fixed",
+                          "value": 25
+                        },
+                        "line_height": 20
+                      }
+                    ],
+                    "paddings": {
+                      "top": 22,
+                      "right": 16,
+                      "left": 16
+                    },
+                    "content_alignment_horizontal": "left",
+                    "content_alignment_vertical": "center"
+                  },
+                  {
+                    "type": "separator",
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "fixed",
+                      "value": 1
+                    },
+                    "alignment_horizontal": "center",
+                    "alignment_vertical": "center",
+                    "margins": {
+                      "top": 6,
+                      "right": 16,
+                      "bottom": 6,
+                      "left": 16
+                    },
+                    "background": [
+                      {
+                        "type": "solid",
+                        "color": "#d8d8d8"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "container",
+                    "id": "sizeSelectorContainer",
+                    "debug_info": {
+                      "custom": {
+                        "name": "SizeSelector"
+                      }
+                    },
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "wrap_content"
+                    },
+                    "orientation": "horizontal",
+                    "alignment_horizontal": "center",
+                    "alignment_vertical": "center",
+                    "items": [
+                      {
+                        "type": "text",
+                        "text": "24oz",
+                        "font_size": 14,
+                        "width": {
+                          "type": "wrap_content",
+                          "constrained": true
+                        },
+                        "background": [
+                          {
+                            "type": "solid",
+                            "color": "#bedefb"
+                          }
+                        ],
+                        "paddings": {
+                          "top": 8,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        },
+                        "border": {
+                          "corner_radius": 24
+                        },
+                        "font_weight": "medium",
+                        "text_color": "#0057ff",
+                        "margins": {
+                          "right": 8
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "32oz",
+                        "font_size": 14,
+                        "width": {
+                          "type": "wrap_content",
+                          "constrained": true
+                        },
+                        "background": [
+                          {
+                            "type": "solid",
+                            "color": "#80e4e4e4"
+                          }
+                        ],
+                        "paddings": {
+                          "top": 8,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        },
+                        "border": {
+                          "corner_radius": 24
+                        },
+                        "font_weight": "medium",
+                        "text_color": "#242424",
+                        "margins": {
+                          "right": 8
+                        },
+                        "height": {
+                          "type": "fixed",
+                          "value": 34
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "40oz",
+                        "font_size": 14,
+                        "width": {
+                          "type": "wrap_content",
+                          "constrained": true
+                        },
+                        "background": [
+                          {
+                            "type": "solid",
+                            "color": "#80e4e4e4"
+                          }
+                        ],
+                        "paddings": {
+                          "top": 8,
+                          "right": 16,
+                          "bottom": 8,
+                          "left": 16
+                        },
+                        "border": {
+                          "corner_radius": 24
+                        },
+                        "font_weight": "medium",
+                        "text_color": "#242424",
+                        "margins": {
+                          "right": 8
+                        }
+                      }
+                    ],
+                    "margins": {
+                      "top": 14,
+                      "right": 16,
+                      "bottom": 6,
+                      "left": 16
+                    }
+                  },
+                  {
+                    "type": "container",
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "wrap_content"
+                    },
+                    "orientation": "horizontal",
+                    "alignment_vertical": "center",
+                    "items": [
+                      {
+                        "type": "container",
+                        "width": {
+                          "type": "fixed",
+                          "value": 120
+                        },
+                        "height": {
+                          "type": "fixed",
+                          "value": 150
+                        },
+                        "alignment_horizontal": "center",
+                        "alignment_vertical": "center",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "\n",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "match_parent"
+                            },
+                            "background": [
+                              {
+                                "type": "solid",
+                                "color": "#e0e0e0"
+                              }
+                            ],
+                            "border": {
+                              "corner_radius": 2
+                            }
+                          }
+                        ],
+                        "border": {
+                          "corner_radius": 2
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "width": {
+                          "type": "match_parent"
+                        },
+                        "height": {
+                          "type": "match_parent"
+                        },
+                        "alignment_horizontal": "center",
+                        "alignment_vertical": "center",
+                        "items": [
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "orientation": "horizontal",
+                            "alignment_vertical": "center",
+                            "items": [
+                              {
+                                "type": "text",
+                                "text": "Stainless Steel Water Bottle",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 15
+                                },
+                                "font_size": 16,
+                                "line_height": 14,
+                                "font_weight": "medium"
+                              },
+                              {
+                                "type": "text",
+                                "text": "In Stock",
+                                "font_size": 14,
+                                "width": {
+                                  "type": "wrap_content",
+                                  "constrained": true
+                                },
+                                "alignment_horizontal": "center",
+                                "alignment_vertical": "center",
+                                "background": [
+                                  {
+                                    "type": "solid",
+                                    "color": "#dcf2eb"
+                                  }
+                                ],
+                                "paddings": {
+                                  "top": 4,
+                                  "right": 12,
+                                  "bottom": 4,
+                                  "left": 12
+                                },
+                                "border": {
+                                  "stroke": {
+                                    "color": "#85d4b8",
+                                    "width": 1
+                                  },
+                                  "corner_radius": 24
+                                },
+                                "text_color": "#088257",
+                                "font_weight": "regular"
+                              }
+                            ],
+                            "margins": {
+                              "top": 4,
+                              "bottom": 4
+                            },
+                            "content_alignment_horizontal": "center",
+                            "content_alignment_vertical": "center"
+                          },
+                          {
+                            "type": "text",
+                            "text": "Owala 24 oz. FreeSip",
+                            "font_size": 14,
+                            "width": {
+                              "type": "wrap_content",
+                              "constrained": true
+                            },
+                            "alignment_horizontal": "left",
+                            "alignment_vertical": "center",
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "line_height": 16
+                          },
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "alignment_horizontal": "center",
+                            "alignment_vertical": "center",
+                            "items": [
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "In Stock - ",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 15
+                                    },
+                                    "font_weight": "medium"
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "24 available",
+                                    "font_size": 12,
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "text_color": "#08a870",
+                                    "font_weight": "medium"
+                                  }
+                                ],
+                                "paddings": {
+                                  "top": 14
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "Colors",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "font_weight": "medium",
+                                    "paddings": {
+                                      "top": 4,
+                                      "right": 6
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 19
+                                    },
+                                    "font_size": 12
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "orientation": "horizontal",
+                                    "alignment_vertical": "center",
+                                    "items": [
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#F7CBB5",
+                                              "#8AD3E0"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      },
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#00ffd1",
+                                              "#0038ff"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      },
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#8e7cff",
+                                              "#000000"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 4,
+                                      "left": 4
+                                    }
+                                  }
+                                ],
+                                "margins": {
+                                  "top": 4,
+                                  "bottom": 4
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "wrap_content"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "alignment_horizontal": "left",
+                            "alignment_vertical": "center",
+                            "orientation": "horizontal",
+                            "conditions": [
+                              {
+                                "type": "max_width",
+                                "value": 507,
+                                "properties": {
+                                  "orientation": "vertical"
+                                }
+                              }
+                            ],
+                            "items": [
+                              {
+                                "type": "image",
+                                "image_url": "https://www.svgrepo.com/show/521170/location-1.svg",
+                                "width": {
+                                  "type": "fixed",
+                                  "value": 20
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 20
+                                },
+                                "margins": {
+                                  "right": 4,
+                                  "left": 4
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "wrap_content"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "content_alignment_horizontal": "space_between",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Wearehouse : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "A",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium"
+                                      }
+                                    ],
+                                    "orientation": "horizontal",
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "orientation": "horizontal",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Aisle : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "B2",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium",
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "orientation": "horizontal",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Shelf : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "Level 2",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium",
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  }
+                                ]
+                              }
+                            ],
+                            "background": [
+                              {
+                                "type": "solid",
+                                "color": "#f7f9fa"
+                              }
+                            ],
+                            "content_alignment_horizontal": "left",
+                            "content_alignment_vertical": "center",
+                            "paddings": {
+                              "top": 6,
+                              "bottom": 6
+                            }
+                          }
+                        ],
+                        "margins": {
+                          "left": 14
+                        }
+                      }
+                    ],
+                    "margins": {
+                      "top": 8,
+                      "right": 16,
+                      "left": 16
+                    },
+                    "border": {
+                      "stroke": {
+                        "color": "#cccccc",
+                        "width": 1
+                      },
+                      "corner_radius": 4
+                    },
+                    "paddings": {
+                      "top": 14,
+                      "right": 14,
+                      "bottom": 14,
+                      "left": 14
+                    }
+                  },
+                  {
+                    "type": "container",
+                    "width": {
+                      "type": "match_parent"
+                    },
+                    "height": {
+                      "type": "wrap_content"
+                    },
+                    "orientation": "horizontal",
+                    "alignment_vertical": "center",
+                    "items": [
+                      {
+                        "type": "container",
+                        "width": {
+                          "type": "fixed",
+                          "value": 120
+                        },
+                        "height": {
+                          "type": "fixed",
+                          "value": 150
+                        },
+                        "alignment_horizontal": "center",
+                        "alignment_vertical": "center",
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "\n",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "match_parent"
+                            },
+                            "background": [
+                              {
+                                "type": "solid",
+                                "color": "#e0e0e0"
+                              }
+                            ],
+                            "border": {
+                              "corner_radius": 2
+                            }
+                          }
+                        ],
+                        "border": {
+                          "corner_radius": 2
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "width": {
+                          "type": "match_parent"
+                        },
+                        "height": {
+                          "type": "match_parent"
+                        },
+                        "alignment_horizontal": "center",
+                        "alignment_vertical": "center",
+                        "items": [
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "orientation": "horizontal",
+                            "alignment_vertical": "center",
+                            "items": [
+                              {
+                                "type": "text",
+                                "text": "Stainless Steel Water Bottle",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 15
+                                },
+                                "font_size": 16,
+                                "line_height": 14,
+                                "font_weight": "medium"
+                              },
+                              {
+                                "type": "text",
+                                "text": "In Stock",
+                                "font_size": 14,
+                                "width": {
+                                  "type": "wrap_content",
+                                  "constrained": true
+                                },
+                                "alignment_horizontal": "center",
+                                "alignment_vertical": "center",
+                                "background": [
+                                  {
+                                    "type": "solid",
+                                    "color": "#dcf2eb"
+                                  }
+                                ],
+                                "paddings": {
+                                  "top": 4,
+                                  "right": 12,
+                                  "bottom": 4,
+                                  "left": 12
+                                },
+                                "border": {
+                                  "stroke": {
+                                    "color": "#85d4b8",
+                                    "width": 1
+                                  },
+                                  "corner_radius": 24
+                                },
+                                "text_color": "#088257",
+                                "font_weight": "regular"
+                              }
+                            ],
+                            "margins": {
+                              "top": 4,
+                              "bottom": 4
+                            },
+                            "content_alignment_horizontal": "center",
+                            "content_alignment_vertical": "center"
+                          },
+                          {
+                            "type": "text",
+                            "text": "Owala 24 oz. FreeSip",
+                            "font_size": 14,
+                            "width": {
+                              "type": "wrap_content",
+                              "constrained": true
+                            },
+                            "alignment_horizontal": "left",
+                            "alignment_vertical": "center",
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "line_height": 16
+                          },
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "match_parent"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "alignment_horizontal": "center",
+                            "alignment_vertical": "center",
+                            "items": [
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "In Stock - ",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 15
+                                    },
+                                    "font_weight": "medium"
+                                  },
+                                  {
+                                    "type": "text",
+                                    "text": "40 available",
+                                    "font_size": 12,
+                                    "width": {
+                                      "type": "wrap_content",
+                                      "constrained": true
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "text_color": "#08a870",
+                                    "font_weight": "medium"
+                                  }
+                                ],
+                                "paddings": {
+                                  "top": 14
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "match_parent"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "text",
+                                    "text": "Colors",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "font_weight": "medium",
+                                    "paddings": {
+                                      "top": 4,
+                                      "right": 6
+                                    },
+                                    "height": {
+                                      "type": "fixed",
+                                      "value": 19
+                                    },
+                                    "font_size": 12
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "orientation": "horizontal",
+                                    "alignment_vertical": "center",
+                                    "items": [
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#F7CBB5",
+                                              "#8AD3E0"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      },
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#00ffd1",
+                                              "#0038ff"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      },
+                                      {
+                                        "type": "container",
+                                        "width": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 24
+                                        },
+                                        "border": {
+                                          "corner_radius": 20
+                                        },
+                                        "background": [
+                                          {
+                                            "type": "gradient",
+                                            "colors": [
+                                              "#8e7cff",
+                                              "#000000"
+                                            ],
+                                            "angle": 135
+                                          }
+                                        ],
+                                        "items": [
+                                          {
+                                            "type": "text",
+                                            "text": "",
+                                            "font_size": 12,
+                                            "transform": {
+                                              "rotation": 0
+                                            }
+                                          }
+                                        ],
+                                        "margins": {
+                                          "right": 4,
+                                          "left": 4
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 4,
+                                      "left": 4
+                                    }
+                                  }
+                                ],
+                                "margins": {
+                                  "top": 4,
+                                  "bottom": 4
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "container",
+                            "width": {
+                              "type": "wrap_content"
+                            },
+                            "height": {
+                              "type": "wrap_content"
+                            },
+                            "alignment_horizontal": "left",
+                            "alignment_vertical": "center",
+                            "orientation": "horizontal",
+                            "conditions": [
+                              {
+                                "type": "max_width",
+                                "value": 507,
+                                "properties": {
+                                  "orientation": "vertical"
+                                }
+                              }
+                            ],
+                            "items": [
+                              {
+                                "type": "image",
+                                "image_url": "https://www.svgrepo.com/show/521170/location-1.svg",
+                                "width": {
+                                  "type": "fixed",
+                                  "value": 20
+                                },
+                                "height": {
+                                  "type": "fixed",
+                                  "value": 20
+                                },
+                                "margins": {
+                                  "right": 4,
+                                  "left": 4
+                                }
+                              },
+                              {
+                                "type": "container",
+                                "width": {
+                                  "type": "wrap_content"
+                                },
+                                "height": {
+                                  "type": "wrap_content"
+                                },
+                                "orientation": "horizontal",
+                                "content_alignment_horizontal": "space_between",
+                                "alignment_vertical": "center",
+                                "items": [
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Wearehouse : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "A",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium"
+                                      }
+                                    ],
+                                    "orientation": "horizontal",
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "orientation": "horizontal",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Aisle : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "B2",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium",
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  },
+                                  {
+                                    "type": "container",
+                                    "width": {
+                                      "type": "wrap_content"
+                                    },
+                                    "height": {
+                                      "type": "wrap_content"
+                                    },
+                                    "alignment_horizontal": "center",
+                                    "alignment_vertical": "center",
+                                    "orientation": "horizontal",
+                                    "items": [
+                                      {
+                                        "type": "text",
+                                        "text": "Shelf : ",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      },
+                                      {
+                                        "type": "text",
+                                        "text": "Level 3",
+                                        "width": {
+                                          "type": "wrap_content"
+                                        },
+                                        "font_weight": "medium",
+                                        "height": {
+                                          "type": "fixed",
+                                          "value": 15
+                                        }
+                                      }
+                                    ],
+                                    "margins": {
+                                      "right": 16
+                                    }
+                                  }
+                                ]
+                              }
+                            ],
+                            "background": [
+                              {
+                                "type": "solid",
+                                "color": "#f7f9fa"
+                              }
+                            ],
+                            "content_alignment_horizontal": "left",
+                            "content_alignment_vertical": "center",
+                            "paddings": {
+                              "top": 6,
+                              "bottom": 6
+                            }
+                          }
+                        ],
+                        "margins": {
+                          "left": 14
+                        }
+                      }
+                    ],
+                    "margins": {
+                      "top": 8,
+                      "right": 16,
+                      "left": 16
+                    },
+                    "border": {
+                      "stroke": {
+                        "color": "#cccccc",
+                        "width": 1
+                      },
+                      "corner_radius": 4
+                    },
+                    "paddings": {
+                      "top": 14,
+                      "right": 14,
+                      "bottom": 14,
+                      "left": 14
+                    }
+                  }
+                ],
+                "background": [
+                  {
+                    "type": "solid",
+                    "color": "#ffffff"
+                  }
+                ],
+                "margins": {
+                  "top": 20,
+                  "right": 10,
+                  "left": 10
+                },
+                "border": {
+                  "corners_radius": {
+                    "top-left": 22,
+                    "top-right": 22
+                  }
+                },
+                "paddings": {
+                  "bottom": 40
+                }
+              }
+            ],
+            "border": {
+              "corners_radius": {
+                "top-left": 22,
+                "top-right": 22
+              }
+            }
+          }
+        }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-09T14:29:10.455Z"
+}

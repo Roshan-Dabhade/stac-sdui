@@ -1,0 +1,156 @@
+{
+  "id": "edit_delete_states",
+  "template": {
+    "card": {
+      "log_id": "edit_delete_states",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "orientation": "vertical",
+            "paddings": {
+              "left": 12,
+              "right": 12,
+              "top": 12,
+              "bottom": 12
+            },
+            "background": [
+              {
+                "type": "solid",
+                "color": "#FFFFFF"
+              }
+            ],
+            "border": {
+              "corner_radius": 10
+            },
+            "items": [
+              {
+                "type": "text",
+                "text": "@{title}",
+                "font_size": 16,
+                "font_weight": "medium",
+                "margins": {
+                  "bottom": 8
+                }
+              },
+              {
+                "type": "text",
+                "text": "@{address}",
+                "font_size": 14,
+                "text_color": "#555555",
+                "margins": {
+                  "bottom": 12
+                }
+              },
+              {
+                "type": "container",
+                "orientation": "horizontal",
+                "items": [
+                  {
+                    "type": "container",
+                    "paddings": {
+                      "left": 12,
+                      "right": 12,
+                      "top": 8,
+                      "bottom": 8
+                    },
+                    "border": {
+                      "corner_radius": 8
+                    },
+                    "background": [
+                      {
+                        "type": "solid",
+                        "color": "#F4F6F8"
+                      }
+                    ],
+                    "items": [
+                      {
+                        "type": "text",
+                        "text": "Edit",
+                        "font_size": 14,
+                        "text_alignment_horizontal": "center",
+                        "text_alignment_vertical": "center",
+                        "height": {
+                          "type": "fixed",
+                          "value": 19
+                        }
+                      }
+                    ],
+                    "actions": [
+                      {
+                        "log_id": "go_to_edit",
+                        "typed": {
+                          "type": "set_state",
+                          "state_id": 1
+                        }
+                      }
+                    ],
+                    "margins": {
+                      "right": 8
+                    }
+                  },
+                  {
+                    "type": "container",
+                    "paddings": {
+                      "left": 12,
+                      "right": 12,
+                      "top": 8,
+                      "bottom": 8
+                    },
+                    "border": {
+                      "corner_radius": 8
+                    },
+                    "background": [
+                      {
+                        "type": "solid",
+                        "color": "#EFEFF1"
+                      }
+                    ],
+                    "items": [
+                      {
+                        "type": "text",
+                        "text": "Delete",
+                        "font_size": 14,
+                        "text_alignment_horizontal": "center",
+                        "text_alignment_vertical": "center",
+                        "text_color": "#B00020",
+                        "height": {
+                          "type": "fixed",
+                          "value": 18
+                        }
+                      }
+                    ],
+                    "actions": [
+                      {
+                        "log_id": "delete_action",
+                        "typed": {
+                          "type": "log",
+                          "message": "delete_pressed"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "variables": [
+        {
+          "type": "string",
+          "name": "title",
+          "value": "Shipping address"
+        },
+        {
+          "type": "string",
+          "name": "address",
+          "value": "221B Baker Street, London"
+        }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-10T06:54:55.724Z"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "product card",
+  "template": {
+    "card": {
+      "log_id": "product card",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "height": { "type": "match_parent" },
+            "items": [
+              {
+                "type": "image",
+                "image_url": "@{productImageUrl}",
+                "width": { "type": "match_parent" },
+                "height": { "type": "fixed", "value": 180 },
+                "border": { "corner_radius": 8 }
+              },
+              {
+                "type": "text",
+                "text": "@{productTitle}",
+                "font_size": 18,
+                "font_weight": "medium",
+                "margins": { "top": 8 }
+              },
+              {
+                "type": "text",
+                "text": "@{productDescription}",
+                "font_size": 14,
+                "text_color": "#555555",
+                "margins": { "top": 4 }
+              },
+              {
+                "type": "text",
+                "text": "@{productCurrency} @{productPrice}",
+                "font_size": 16,
+                "font_weight": "bold",
+                "text_color": "#0b69ff",
+                "margins": { "top": 8 }
+              },
+              {
+                "type": "container",
+                "orientation": "horizontal",
+                "items": [
+                  {
+                    "type": "text",
+                    "text": "-",
+                    "font_size": 18,
+                    "margins": { "right": 8 },
+                    "paddings": { "left": 8, "right": 8, "top": 4, "bottom": 4 },
+                    "border": { "corner_radius": 6 },
+                    "background": [
+                      { "type": "solid", "color": "#eeeeee" }
+                    ],
+                    "text_alignment_horizontal": "center"
+                  },
+                  {
+                    "type": "text",
+                    "text": "@{productQty}",
+                    "font_size": 16,
+                    "margins": { "right": 8 },
+                    "text_alignment_horizontal": "center"
+                  },
+                  {
+                    "type": "text",
+                    "text": "+",
+                    "font_size": 18,
+                    "paddings": { "left": 8, "right": 8, "top": 4, "bottom": 4 },
+                    "border": { "corner_radius": 6 },
+                    "background": [
+                      { "type": "solid", "color": "#0b69ff" }
+                    ],
+                    "text_color": "#ffffff",
+                    "text_alignment_horizontal": "center",
+                    "width": { "type": "fixed", "value": 110 }
+                  }
+                ],
+                "margins": { "top": 12 }
+              },
+              {
+                "type": "container",
+                "background": [
+                  { "type": "solid", "color": "#ff5722" }
+                ],
+                "border": { "corner_radius": 6 },
+                "paddings": {
+                  "left": 12,
+                  "right": 12,
+                  "top": 10,
+                  "bottom": 10
+                },
+                "margins": { "top": 14 },
+                "width": { "type": "match_parent" },
+                "items": [
+                  {
+                    "type": "text",
+                    "text": "@{primaryButtonLabel}",
+                    "text_alignment_vertical": "center",
+                    "text_alignment_horizontal": "center",
+                    "font_weight": "medium",
+                    "text_color": "#ffffff"
+                  }
+                ]
+              }
+            ],
+            "paddings": {
+              "left": 16,
+              "right": 16,
+              "top": 16,
+              "bottom": 16
+            },
+            "background": [
+              { "type": "solid", "color": "#fafafa" }
+            ],
+            "border": { "corner_radius": 12 }
+          }
+        }
+      ],
+      "variables": [
+        { "type": "string", "name": "productImageUrl", "value": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0ZaMOOcbGwnerojB_OGNbrUZd36dMJDMRY8QBJob0mNVD7OsIfgZvpGH7AzpaYUfyE4vH&s" },
+        { "type": "string", "name": "productTitle", "value": "Awesome product" },
+        { "type": "string", "name": "productDescription", "value": "This is a very cool product with amazing features." },
+        { "type": "string", "name": "productCurrency", "value": "$" },
+        { "type": "string", "name": "productPrice", "value": "19.99" },
+        { "type": "string", "name": "productQty", "value": "1" },
+        { "type": "string", "name": "primaryButtonLabel", "value": "Add to cart" }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-08T08:43:53.930Z"
+}

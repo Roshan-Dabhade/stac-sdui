@@ -1,0 +1,87 @@
+{
+  "Owala FreeSip": {
+    "model": "Owala FreeSip",
+    "sizes": [
+      {
+        "size": "24oz",
+        "isSelected": true,
+        "products": [
+          {
+            "title": "Blue",
+            "description": "Available in Warehouse A"
+          }
+        ]
+      },
+      {
+        "size": "32oz",
+        "isSelected": false,
+        "products": [
+          {
+            "title": "Black",
+            "description": "Low stock"
+          }
+        ]
+      },
+      {
+        "size": "40oz",
+        "isSelected": false,
+        "products": [
+          {
+            "title": "White",
+            "description": "Out of stock"
+          }
+        ]
+      },{
+        "size": "50oz",
+        "isSelected": false,
+        "products": [
+          {
+            "title": "White",
+            "description": "Out of stock"
+          }
+        ]
+      }
+    ],
+    "items": [
+      {
+        "title": "24oz – Blue",
+        "description": "Available in Warehouse A"
+      },
+      {
+        "title": "32oz – Black",
+        "description": "Low stock"
+      },
+      {
+        "title": "40oz – White",
+        "description": "Out of stock"
+      },      {
+        "title": "50oz – White",
+        "description": "Out of stock"
+      }
+    ]
+  },
+  "Owala Tumblers": {
+    "items": [
+      {
+        "title": "12oz – Steel",
+        "description": "Warehouse B"
+      },
+      {
+        "title": "24oz – Matte Black",
+        "description": "Limited availability"
+      }
+    ]
+  },
+  "Owala Marvel Variant": {
+    "items": [
+      {
+        "title": "12oz – Spider-Man",
+        "description": "Special Edition"
+      },
+      {
+        "title": "32oz – Iron Man",
+        "description": "Only 5 left"
+      }
+    ]
+  }
+}

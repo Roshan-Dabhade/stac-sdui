@@ -1,0 +1,256 @@
+{
+  "Owala_FreeSip_24oz": {
+    "items": [
+      {
+        "title": "Owala FreeSip 24oz – Blue",
+        "description": "Leakproof, BPA-free bottle",
+        "price": "$24.99",
+        "availableStock": 24,
+        "productImg": "https://m.media-amazon.com/images/I/41mlvu6qLHL._SX425_.jpg",
+        "color": [
+          [
+            "#ffd5b0",
+            "#24fff8"
+          ],
+          [
+            "#24fff8",
+            "#0606cc"
+          ],
+          [
+            "#242424",
+            "#ffd5b0"
+          ]
+        ],
+        "location": {
+          "warehouse": "A",
+          "aisle": "B2",
+          "shelf": "Level 2"
+        }
+      },
+      {
+        "title": "Owala FreeSip 24oz – Black",
+        "description": "Leakproof, BPA-free bottle",
+        "price": "$24.99",
+        "availableStock": 24,
+        "productImg": "https://m.media-amazon.com/images/I/41JXjvuj2sL._SY550_.jpg",
+        "color": [
+          [
+            "#ffd5b0",
+            "#ffd5b0"
+          ],
+          [
+            "#ffd5b0",
+            "#0606cc"
+          ],
+          [
+            "#242424",
+            "#ffd5b0"
+          ]
+        ],
+        "location": {
+          "warehouse": "B",
+          "aisle": "B1",
+          "shelf": "Level 3"
+        }
+      },
+      {
+        "title": "Owala FreeSip 24oz – Black",
+        "description": "Stainless steel variant",
+        "price": "$29.99",
+        "availableStock": 18,
+        "productImg": "https://m.media-amazon.com/images/I/41JXjvuj2sL._SY550_.jpg",
+        "color": [
+          [
+            "#000000",
+            "#000000"
+          ],
+          [
+            "#242424",
+            "#444444"
+          ]
+        ],
+        "location": {
+          "warehouse": "A",
+          "aisle": "B3",
+          "shelf": "Level 1"
+        }
+      }
+    ]
+  },
+  "Owala_FreeSip_32oz": {
+    "items": [
+      {
+        "title": "Owala FreeSip 32oz – Green",
+        "description": "Extra capacity bottle",
+        "price": "$34.99",
+        "availableStock": 12,
+        "productImg": "https://m.media-amazon.com/images/I/216yFGIA1sL._SX425_.jpg",
+        "color": [
+          [
+            "#1f7a1f",
+            "#a8e6a3"
+          ],
+          [
+            "#ffd5b0",
+            "#0606cc"
+          ]
+        ],
+        "location": {
+          "warehouse": "B",
+          "aisle": "C1",
+          "shelf": "Level 3"
+        }
+      },
+      {
+        "title": "Owala FreeSip 32oz – Red",
+        "description": "Extra capacity bottle",
+        "price": "$34.99",
+        "availableStock": 0,
+        "productImg": "https://m.media-amazon.com/images/I/41BuVkWpauL.jpg",
+        "color": [
+          [
+            "#ffd5b0",
+            "#24fff8"
+          ],
+          [
+            "#2e8b57",
+            "#c1f0c1"
+          ]
+        ],
+        "location": {
+          "warehouse": "A",
+          "aisle": "C2",
+          "shelf": "Level 3"
+        }
+      }
+    ]
+  },
+  "Owala_Tumblers_12oz": {
+    "items": [
+      {
+        "title": "Owala Tumblers 12oz – Green",
+        "description": "Compact insulated tumbler",
+        "price": "$19.99",
+        "availableStock": 30,
+        "productImg": "https://m.media-amazon.com/images/I/216yFGIA1sL._SX425_.jpg",
+        "color": [
+          [
+            "#1f7a1f",
+            "#c1f0c1"
+          ]
+        ],
+        "location": {
+          "warehouse": "B",
+          "aisle": "C2",
+          "shelf": "Level 1"
+        }
+      }
+    ]
+  },
+  "Owala_Tumblers_24oz": {
+    "items": [
+      {
+        "title": "Owala Tumblers 24oz – Green",
+        "description": "Large insulated tumbler",
+        "price": "$34.99",
+        "availableStock": 20,
+        "productImg": "https://m.media-amazon.com/images/I/216yFGIA1sL._SX425_.jpg",
+        "color": [
+          [
+            "#1f7a1f",
+            "#a8e6a3"
+          ],
+          [
+            "#2e8b57",
+            "#c1f0c1"
+          ]
+        ],
+        "location": {
+          "warehouse": "C",
+          "aisle": "D1",
+          "shelf": "Level 2"
+        }
+      },
+      {
+        "title": "Owala Tumblers 24oz – Black",
+        "description": "Stainless steel variant",
+        "price": "$29.99",
+        "availableStock": 15,
+        "productImg": "https://m.media-amazon.com/images/I/41JXjvuj2sL._SY550_.jpg",
+        "color": [
+          [
+            "#000000",
+            "#242424"
+          ]
+        ],
+        "location": {
+          "warehouse": "C",
+          "aisle": "D1",
+          "shelf": "Level 3"
+        }
+      }
+    ]
+  },
+  "Owala_FreeSip_40oz": {
+    "items": [
+      {
+        "title": "Owala FreeSip 40oz – Blue",
+        "description": "Large leakproof bottle",
+        "price": "$39.99",
+        "availableStock": 10,
+        "productImg": "https://m.media-amazon.com/images/I/41mlvu6qLHL._SX425_.jpg",
+        "color": [
+          [
+            "#0606cc",
+            "#a3b9ff"
+          ],
+          [
+            "#242424",
+            "#0606cc"
+          ]
+        ],
+        "location": {
+          "warehouse": "D",
+          "aisle": "E1",
+          "shelf": "Level 4"
+        }
+      },
+      {
+        "title": "Owala FreeSip 40oz – Black",
+        "description": "Stainless steel large bottle",
+        "price": "$44.99",
+        "availableStock": 8,
+        "productImg": "https://m.media-amazon.com/images/I/41JXjvuj2sL._SY550_.jpg",
+        "color": [
+          [
+            "#000000",
+            "#242424"
+          ]
+        ],
+        "location": {
+          "warehouse": "D",
+          "aisle": "E2",
+          "shelf": "Level 2"
+        }
+      },
+      {
+        "title": "Owala FreeSip 40oz – Blue (Limited)",
+        "description": "Limited edition colorway",
+        "price": "$42.99",
+        "availableStock": 5,
+        "productImg": "https://m.media-amazon.com/images/I/41mlvu6qLHL._SX425_.jpg",
+        "color": [
+          [
+            "#3f51ff",
+            "#9bb0ff"
+          ]
+        ],
+        "location": {
+          "warehouse": "D",
+          "aisle": "E3",
+          "shelf": "Level 1"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "jack_whiskey_flavors",
+  "templateId": "jack_whiskey_flavors",
+  "payload": {
+    "products": [
+      {
+        "id": "blackberry",
+        "flavor": "Blackberry",
+        "name": "Jack Daniel’s Tennessee Whiskey Blackberry 1L",
+        "status": "In Stock",
+        "stock_text": "In Stock – 15 bottles",
+        "sizes_text": "Available Sizes – 750ml (Single), 50ml (Pack)",
+        "location_text": "Warehouse: A · Aisle: B2 · Shelf: Level 3",
+        "image_url": "https://images.unsplash.com/photo-1600180758895-7d4b9b9bc7f1?q=80&w=640"
+      },
+      {
+        "id": "honey",
+        "flavor": "Honey",
+        "name": "Jack Daniel’s Tennessee Honey 1L",
+        "status": "In Stock",
+        "stock_text": "In Stock – 12 bottles",
+        "sizes_text": "Available Sizes – 700ml, 1L",
+        "location_text": "Warehouse: A · Aisle: C1 · Shelf: Level 2",
+        "image_url": "https://images.unsplash.com/photo-1628557044797-fc9e8d604bdf?q=80&w=640"
+      },
+      {
+        "id": "apple",
+        "flavor": "Apple",
+        "name": "Jack Daniel’s Tennessee Apple 1L",
+        "status": "In Stock",
+        "stock_text": "In Stock – 8 bottles",
+        "sizes_text": "Available Sizes – 700ml, 1L",
+        "location_text": "Warehouse: B · Aisle: A4 · Shelf: Level 1",
+        "image_url": "https://images.unsplash.com/photo-1595974411788-0d81e1b2fcdc?q=80&w=640"
+      },
+      {
+        "id": "single_barrel",
+        "flavor": "Single Barrel",
+        "name": "Jack Daniel’s Single Barrel 1L",
+        "status": "Limited",
+        "stock_text": "In Stock – 4 bottles",
+        "sizes_text": "Available Sizes – 700ml, 1L",
+        "location_text": "Warehouse: B · Aisle: D3 · Shelf: Level 2",
+        "image_url": "https://images.unsplash.com/photo-1582819509231-6bb5e45d2c89?q=80&w=640"
+      }
+    ],
+    "selected_index": 0
+  },
+  "timestamp": "2025-12-08T12:45:00Z"
+}

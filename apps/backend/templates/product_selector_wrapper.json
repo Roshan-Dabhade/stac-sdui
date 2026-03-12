@@ -1,0 +1,18 @@
+{
+  "type": "singleChildScrollView",
+  "padding": 16,
+  "child": {
+    "type": "column",
+    "crossAxisAlignment": "start",
+    "children": [
+
+      {
+        "type": "templateResolver",
+        "nextTemplateToOpen": "horizontalProductSelector",
+        "listKey": "_list",
+        "defaultKey": "{{defaultSelectedKey}}",
+        "registryKey": "selected_product_key"
+      }
+    ]
+  }
+}

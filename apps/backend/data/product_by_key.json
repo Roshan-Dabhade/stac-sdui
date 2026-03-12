@@ -1,0 +1,37 @@
+{
+  "owala": {
+    "items": {
+      "title": "Owala Stainless Steel Triple Layer Insulated Travel Tumbler",
+      "sizes": "1200ml, 860ml",
+      "stock": { "count": 15, "status": "In Stock" },
+      "location": {
+        "warehouse": "A",
+        "aisle": "B2",
+        "shelf": "Level 3"
+      },
+      "image": "https://m.media-amazon.com/images/I/416LFLqT53L._SY550_.jpg"
+    }
+  },
+  "herta": {
+    "items": {
+      "title": "Herta Insulated Travel Tumbler",
+      "sizes": "1200ml",
+      "stock": { "count": 21, "status": "In Stock" },
+      "location": {
+        "warehouse": "B",
+        "aisle": "C1",
+        "shelf": "Level 2"
+      },
+      "image": "https://m.media-amazon.com/images/I/21HxuFwgOxL._SX425_.jpg"
+    }
+  },
+  "voroly": {
+    "items": {
+      "title": "Voroly Tumbler with lid and Straw",
+      "sizes": "1200ml",
+      "stock": { "count": 0, "status": "Not Available" },
+      "location": null,
+      "image": "https://m.media-amazon.com/images/I/51uo+VkiIQL._SX425_.jpg"
+    }
+  }
+}

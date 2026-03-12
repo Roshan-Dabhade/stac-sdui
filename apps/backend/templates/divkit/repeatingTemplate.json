@@ -1,0 +1,26 @@
+{
+  "type": "dynamicView",
+  "request": {
+    "url": "https://dummyjson.com/users",
+    "method": "get"
+  },
+  "targetPath": "users",
+  "template": {
+    "type": "listView",
+    "itemTemplate": {
+      "type": "listTile",
+      "title": {
+        "type": "text",
+        "data": "{{firstName}} {{lastName}}"
+      },
+      "subtitle": {
+        "type": "text",
+        "data": "{{email}}"
+      },
+      "leading": {
+        "type": "circleAvatar",
+        "backgroundImage": "{{image}}"
+      }
+    }
+  }
+}

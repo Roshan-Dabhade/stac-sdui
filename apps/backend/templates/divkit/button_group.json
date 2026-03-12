@@ -1,0 +1,170 @@
+{
+  "id": "button_group",
+  "template": {
+    "card": {
+      "log_id": "button_group",
+      "states": [
+        {
+          "state_id": 0,
+          "div": {
+            "type": "container",
+            "orientation": "vertical",
+            "alignment_horizontal": "center",
+            "alignment_vertical": "center",
+            "items": [
+              {
+                "type": "gallery",
+                "orientation": "horizontal",
+                "height": {
+                  "type": "fixed",
+                  "value": 45
+                },
+                "item_builder": {
+                  "data": "@{products}",
+                  "data_element_name": "item",
+                  "prototypes": [
+                    {
+                      "div": {
+                        "type": "container",
+                        "width": {
+                          "type": "wrap_content"
+                        },
+                        "paddings": {
+                          "top": 4,
+                          "bottom": 4,
+                          "left": 8,
+                          "right": 8
+                        },
+                        "items": [
+                          {
+                            "type": "text",
+                            "text": "@{item.getString('name')}",
+                            "font_size": 20,
+                            "alignment_horizontal": "center",
+                            "alignment_vertical": "center",
+                            "text_alignment_horizontal": "center",
+                            "background": [
+                              {
+                                "type": "solid",
+                                "color": "@{selected_index == index ? '#bbfffb' : '#ffffff'}"
+                              }
+                            ],
+                            "text_color": "@{selected_index == index ? '#0057ff' : '#000000'}",
+                            "border": {
+                              "corner_radius": 12
+                            },
+                            "paddings": {
+                              "top": 4,
+                              "right": 22,
+                              "bottom": 4,
+                              "left": 22
+                            },
+                            "margins": {
+                              "top": 2,
+                              "right": 4,
+                              "bottom": 2,
+                              "left": 4
+                            },
+                            "font_weight": 800,
+                            "actions": [
+                              {
+                                "log_id": "select_idx",
+                                "typed": {
+                                  "type": "set_variable",
+                                  "variable_name": "selected_index",
+                                  "value": {
+                                    "type": "integer",
+                                    "value": "@{index}"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                "background": [
+                  {
+                    "type": "solid",
+                    "color": "#ffffff"
+                  }
+                ],
+                "width": {
+                  "type": "wrap_content"
+                },
+                "alignment_horizontal": "left",
+                "margins": {
+                  "left": 46,
+                  "top": 31
+                },
+                "alignment_vertical": "top"
+              },
+              {
+                "type": "container",
+                "width": {
+                  "type": "match_parent"
+                },
+                "height": {
+                  "type": "wrap_content"
+                },
+                "alignment_horizontal": "center",
+                "alignment_vertical": "center",
+                "items": [
+                  {
+                    "type": "text",
+                    "text": "selected btn :  @{getStringFromDict(getDictFromArray(products, selected_index), 'name')}",
+                    "width": {
+                      "type": "fixed",
+                      "value": 183
+                    },
+                    "font_size": 16,
+                    "height": {
+                      "type": "wrap_content"
+                    }
+                  }
+                ],
+                "margins": {
+                  "top": 25,
+                  "bottom": 25
+                },
+                "content_alignment_horizontal": "center",
+                "content_alignment_vertical": "center"
+              }
+            ],
+            "background": [
+              {
+                "type": "solid",
+                "color": "#ffffff"
+              }
+            ]
+          }
+        }
+      ],
+      "variables": [
+        {
+          "type": "array",
+          "name": "products",
+          "value": [
+            {
+              "id": "btn1",
+              "name": "CTA1"
+            },
+            {
+              "id": "btn2",
+              "name": "CTA2"
+            }
+          ]
+        },
+        {
+          "type": "integer",
+          "name": "selected_index",
+          "value": 0
+        }
+      ]
+    },
+    "templates": {}
+  },
+  "savedAt": "2025-12-10T10:08:47.643Z"
+}
